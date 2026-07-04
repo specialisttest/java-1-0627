@@ -1,0 +1,73 @@
+*.cpp ==============> machine code
+*.h    AoT compile     *.exe *.dll *.so
+
+
+*.py ========> target computer
+		интерпретатор
+
+*.js
+JIT = Just-In-Time compile
+
+
+*.java ================>    *.class ========> JVM (JIT compile)
+          AoT compile     (byte code)
+
+JVM + Standart Packages = JRE
+JDK = JRE + DevTools
+
+IDE
+
+Apache NetBeans
+Eclipse
+IntelliJ IDEA (JetBreans)
+
+JDeveloper
+
+Java 1.0
+1.1
+1.2 Java 2
+1.3
+1.4
+..
+1.6 Java 6
+..
+
+1.8_u230 (2015) 1.8.0.231
+9 Java 9
+
+Java 26
+
+abc.cde.Program
+
+abc\cde\Program.java
+
+java.lang
+java.util
+
+javax.swing
+
+
+App
+
+ru.specialist.ui.App
+ru.specialist.web
+ru.specialist.ui
+
+com.google.
+
+ru.yandex.maps
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
