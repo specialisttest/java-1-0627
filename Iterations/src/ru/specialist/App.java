@@ -58,6 +58,18 @@ label:
 		char ch = (code >= 32) ? (char) code : ' ';
 		
 		System.out.printf("%3c", ch);
+		System.out.println();
+		
+		String[] nums = {"Сергей", "Андрей", "Анна"};
+		//for(int i = 0; i < nums.length; i++)
+		//	System.out.println(nums[i]);
+		// while
+		//for(String k : nums)
+		//	System.out.println(k);
+		for(var k : nums)
+			System.out.println(k);
+		
+
 		
 		
 		
