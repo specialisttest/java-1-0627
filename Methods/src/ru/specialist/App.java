@@ -4,6 +4,8 @@ package ru.specialist;
 import static java.lang.Math.*;
 import static java.lang.System.out;
 
+import java.math.BigInteger;
+
 class A {
 	public int a;
 }
@@ -28,6 +30,28 @@ public class App {
 		int r = 1;
 		for(int i = 1; i <= n; i++)
 			r *= i; // r = i*r
+		
+		return r;
+	}
+	
+	/**
+	 * Compute factorial function for integer values (with overflow control)
+	 * @throws ArithmethicException in case of overflow
+	 * @param n
+	 * @return factorial of n
+	 */
+	public static long factorial(long n) {
+		long r = 1;
+		for(long i = 1; i <= n; i++)
+			r = Math.multiplyExact(r, i);
+		
+		return r;
+	}
+	
+	public static BigInteger factorialBig(long n) {
+		BigInteger r = BigInteger.ONE;
+		for(long i = 1; i <= n; i++)
+			r = r.multiply(BigInteger.valueOf(i));
 		
 		return r;
 	}
@@ -142,6 +166,19 @@ public class App {
 		
 		System.out.println( gcd(1071, 462) );
 		System.out.println( gcd(462, 1071) );
+		
+		try {
+			//System.out.printf("13! = %d\n", factorial(13));
+			for(int i = 0; i <= 30; i++)
+				out.printf("%d! = %d\n", i, factorial(i));
+		} catch (ArithmeticException ex) {
+			System.out.println(ex.getMessage());
+		}
+		
+		for(int i = 0; i <= 100; i++)
+			out.printf("%d! = %d\n", i, factorialBig(i));
+		
+		
 		
 	}
 	
