@@ -6,8 +6,44 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 public class App {
+	
+	public static String toBinary(byte n) {
+		return toBinary(n, 8);
+	}
+	public static String toBinary(short n) {
+		return toBinary(n, 16);
+	}
+	public static String toBinary(int n) {
+		return toBinary(n, 32);
+	}
+	public static String toBinary(long n) {
+		return toBinary(n, 64);
+	}
+	
+	public static String toBinary(long n, int size) {
+		char[] bits = new char[size];
+		
+		for(int i=size-1; i >= 0; i--) {
+			bits[i] = ( (n & 1) == 0 ) ? '0' : '1'; // ( (n % 2) == 0 ) ? '0' : '1' 
+			n >>= 1; // n = n >> 1;
+		}
+		
+		return new String(bits);
+	}
 
 	public static void main(String[] args) {
+		
+		System.out.println( toBinary(5) ); // 000101
+		System.out.println( toBinary(7) ); // 000111
+		System.out.println( toBinary(-5) ); 
+		System.out.println( toBinary(-7) ); 
+		
+		short b1 = 5;
+		short b2 = -5;
+		
+		System.out.println( toBinary(b1) ); 
+		System.out.println( toBinary(b2) );
+		
 		// char - UTF16
 		String s1 = new String("abc"); // 1
 		String s2 = new String("abc"); // 2
